@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"c:\\\\mi-sitio-web\\\\landing-page-haroldinaction\\\\Svelte\" -Force)",
+      "Bash(Select-Object Name, FullName, PSIsContainer)",
+      "Read(//c/mi-sitio-web/landing-page-haroldinaction/**)",
+      "Bash(New-Item -ItemType Directory -Force \"c:\\\\mi-sitio-web\\\\landing-page-haroldinaction\\\\Svelte\\\\.hallmark\")",
+      "Bash(Out-Null)"
+    ]
+  }
+}
